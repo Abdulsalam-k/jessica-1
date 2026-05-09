@@ -1,0 +1,103 @@
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  min-height: 100vh;
+  background-color: #141414;
+  font-family: 'Segoe UI', sans-serif;
+  color: #ffffff;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Card ── */
+.card {
+  background-color: #1f1f1f;
+  border-radius: 0.75em;
+  padding: clamp(1.5rem, 5vw, 2.5rem);
+  width: min(100%, 400px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1em;
+}
+
+/* ── Header ── */
+.card__header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5em;
+  text-align: center;
+}
+
+.card__avatar {
+  width: clamp(80px, 20vw, 110px);
+  height: clamp(80px, 20vw, 110px);
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.card__name {
+  font-size: clamp(1.2em, 4vw, 1.6em);
+  font-weight: 700;
+}
+
+.card__location {
+  font-size: 0.85em;
+  font-weight: 600;
+  color: #c5f135;
+}
+
+/* ── Bio ── */
+.card__bio {
+  text-align: center;
+  font-size: 0.85em;
+  color: #aaaaaa;
+}
+
+
+.card__links ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75em;
+  width: min(90%, 340px);
+}
+
+.link {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  font-size: 0.9em;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #2b2b2b;
+  padding: 0.85em 1em;
+  border-radius: 0.5em;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.link:hover {
+  background-color: #c5f135;
+  color: #1f1f1f;
+}
+
+.link--active {
+  background-color: #c5f135;
+  color: #1f1f1f;
+}
+
+
+.card__footer {
+  font-size: 0.75em;
+  color: #555555;
+  text-align: center;
+}
